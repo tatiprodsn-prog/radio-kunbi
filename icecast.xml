@@ -1,0 +1,47 @@
+<icecast>
+  <limits>
+    <clients>100</clients>
+    <sources>2</sources>
+  </limits>
+
+  <authentication>
+    <source-password>kunbi2024</source-password>
+    <relay-password>kunbi2024relay</relay-password>
+    <admin-user>admin</admin-user>
+    <admin-password>kunbi2024admin</admin-password>
+  </authentication>
+
+  <listen-socket>
+    <!-- Render utilise un port dynamique -->
+    <port>10000</port>
+  </listen-socket>
+
+  <hostname>radio-kunbi.onrender.com</hostname>
+
+  <mount>
+    <mount-name>/radiokunbi</mount-name>
+    <stream-name>Radio Kunbi</stream-name>
+    <stream-description>Radio Kunbi - Votre radio en ligne</stream-description>
+    <stream-url>https://radio-kunbi.onrender.com</stream-url>
+    <genre>Various</genre>
+    <bitrate>128</bitrate>
+    <type>audio/mpeg</type>
+    <max-listeners>100</max-listeners>
+  </mount>
+
+  <paths>
+    <logdir>/tmp</logdir>
+    <webroot>/usr/share/icecast/web</webroot>
+    <adminroot>/usr/share/icecast/admin</adminroot>
+  </paths>
+
+  <logging>
+    <accesslog>access.log</accesslog>
+    <errorlog>error.log</errorlog>
+    <loglevel>3</loglevel>
+  </logging>
+
+  <security>
+    <chroot>0</chroot>
+  </security>
+</icecast>
